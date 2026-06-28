@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-papa-navy: #1B263B;
+  --color-papa-forest: #2E4032;
+  --color-papa-sand: #D9C5B2;
+  --color-papa-slate: #415A77;
+  --color-papa-terracotta: #A45A52;
+  
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  
+  --color-border: var(--border);
+}
+
+@layer base {
+  :root {
+    --background: #F8FAFC;
+    --foreground: #0F172A;
+    --card: #FFFFFF;
+    --card-foreground: #0F172A;
+    --primary: #1B263B; /* Navy */
+    --primary-foreground: #FFFFFF;
+    --secondary: #D9C5B2; /* Sand */
+    --secondary-foreground: #1B263B;
+    --muted: #F1F5F9;
+    --muted-foreground: #64748B;
+    --accent: #2E4032; /* Forest */
+    --accent-foreground: #FFFFFF;
+    --border: #E2E8F0;
+    --radius: 0.75rem;
+  }
+  
+  .dark {
+    --background: #0F172A;
+    --foreground: #F8FAFC;
+    --card: #1E293B;
+    --card-foreground: #F8FAFC;
+    --primary: #415A77; /* Slate */
+    --primary-foreground: #FFFFFF;
+    --secondary: #2E4032; /* Forest */
+    --secondary-foreground: #FFFFFF;
+    --muted: #334155;
+    --muted-foreground: #94A3B8;
+    --accent: #A45A52; /* Terracotta */
+    --accent-foreground: #FFFFFF;
+    --border: #334155;
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "nav": {
+    "home": "Home",
+    "community": "Community",
+    "resources": "Resources",
+    "login": "Login"
+  },
+  "hero": {
+    "title": "The sharing space for Fathers",
+    "subtitle": "Join a community of dads to share, learn, and grow together.",
+    "cta": "Join the community"
+  }
+}

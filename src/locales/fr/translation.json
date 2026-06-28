@@ -1,0 +1,13 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "community": "Communauté",
+    "resources": "Ressources",
+    "login": "Connexion"
+  },
+  "hero": {
+    "title": "L'espace d'échange pour les Pères",
+    "subtitle": "Rejoignez une communauté de papas pour échanger, apprendre et grandir ensemble.",
+    "cta": "Rejoindre la communauté"
+  }
+}
